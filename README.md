@@ -13,6 +13,22 @@
 
 ---
 
+### Building Reelfold · 千剪
+
+[![Reelfold app walkthrough](https://reelfold.com/media/reelfold-demo-en.jpg)](https://reelfold.com/demo/)
+
+**[Reelfold](https://github.com/zyziyun/reelfold)** is my free, open-source workbench for creators and course makers. Describe what you want, add your footage or notes, and make a set of videos with captions, covers and versions for each platform, in English and Chinese. Editing and rendering run on your Mac; bring your own AI.
+
+- Plan a set from a folder or SD card, then review and retry each version independently.
+- Record with a teleprompter, edit by transcript, or keep working in Premiere Pro, DaVinci Resolve or CapCut.
+- Prepare a publishing calendar. YouTube uses its official API; other platforms use assisted upload.
+
+[Watch the 44-second demo](https://reelfold.com/demo/) · [Download for macOS](https://github.com/zyziyun/reelfold/releases/latest) · [Read the docs](https://reelfold.com/docs/) · [Source & stars](https://github.com/zyziyun/reelfold)
+
+`Electron` `React` `TypeScript` `Python` `FFmpeg` · MIT licensed
+
+---
+
 ### 🧑‍💻 About Me
 
 - 🚢 Shipping production AI at **Amazon** — S3 Vectors, S3 Files, and agentic console workflows on the AIM framework
