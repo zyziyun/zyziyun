@@ -1,7 +1,7 @@
 <h1 align="center">Hey there 👋 I'm Wendy Yun</h1>
 
 <p align="center">
-  <em>Senior Fullstack AI Engineer · Ships &amp; Teaches Production AI Systems</em>
+  <em>Senior Fullstack AI Engineer · Ships Production AI Systems</em>
 </p>
 
 <p align="center">
@@ -31,8 +31,7 @@
 
 ### 🧑‍💻 About Me
 
-- 🚢 Shipping production AI at **Amazon** — S3 Vectors, S3 Files, and agentic console workflows on the AIM framework
-- 🎓 Teaching a senior **GenAI / AI Engineering** curriculum to 200+ engineers across enterprise cohorts and 1:1 senior mentees
+- 🚢 Shipping production AI at **TikTok (ByteDance)** — AI agents and agent evaluation for Content E-commerce
 - 🛠️ Fullstack across **React / Next.js · Spring Boot / FastAPI · AWS / K3s · vLLM / RAG / MCP**
 - 🌐 Live demos and deployed AI products at [knflow.com](https://knflow.com)
 
