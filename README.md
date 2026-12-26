@@ -13,19 +13,19 @@
 
 ---
 
-### Building Reelfold · 千剪
+### Building [Reelfold · 千剪](https://github.com/zyziyun/reelfold)
 
-[![Reelfold app walkthrough](https://reelfold.com/media/reelfold-demo-en.jpg)](https://reelfold.com/demo/)
+I’m building a free video editor for Mac that lets you **review the next clip while the last one renders**.
 
-**[Reelfold](https://github.com/zyziyun/reelfold)** is my free, open-source workbench for creators and course makers. Describe what you want, add your footage or notes, and make a set of videos with captions, covers and versions for each platform, in English and Chinese. Editing and rendering run on your Mac; bring your own AI.
+[![Reelfold’s footage review workspace with a timed trim, an edit list and photos ready to attach](https://reelfold.com/media/tour-review.jpg)](https://reelfold.com/#tour)
 
-- Plan a set from a folder or SD card, then review and retry each version independently.
-- Record with a teleprompter, edit by transcript, or keep working in Premiere Pro, DaVinci Resolve or CapCut.
-- Prepare a publishing calendar. YouTube uses its official API; other platforms use assisted upload.
+Pause at 0:13 and say “Cut everything up to here.” Drag a photo onto a note, check the fixes AI suggests, then submit the clip when you’re ready. Each take gets its own edited file. Your originals stay intact.
 
-[Watch the 44-second demo](https://reelfold.com/demo/) · [Download for macOS](https://github.com/zyziyun/reelfold/releases/latest) · [Read the docs](https://reelfold.com/docs/) · [Source & stars](https://github.com/zyziyun/reelfold)
+Turn your picks into captioned videos for YouTube, TikTok and 18 other platforms. Editing and rendering run locally. A Windows preview is also available.
 
-`Electron` `React` `TypeScript` `Python` `FFmpeg` · MIT licensed
+[Watch the 20-second walkthrough](https://reelfold.com/#tour) · [30-second demo](https://reelfold.com/demo/) · [Download](https://github.com/zyziyun/reelfold/releases/latest) · [Docs](https://reelfold.com/docs/app/review-footage/) · [GitHub](https://github.com/zyziyun/reelfold)
+
+`Electron` `React` `TypeScript` `Python` `FFmpeg` · [Reelfold Community License](https://github.com/zyziyun/reelfold/blob/main/LICENSE)
 
 ---
 
