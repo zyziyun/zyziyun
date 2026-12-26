@@ -4,7 +4,7 @@
 
 Review your next clip while the last one renders. Dictate edits as you watch, then turn your favorite takes into captioned videos for 20 platforms.
 
-[Download for Mac](https://github.com/zyziyun/reelfold/releases/latest) · [Watch the demo](https://reelfold.com/#tour) · [GitHub](https://github.com/zyziyun/reelfold)
+[Download for Mac](https://github.com/zyziyun/reelfold/releases/latest) · [Watch the demo](https://reelfold.com/#tour) · [⭐ Star Reelfold on GitHub](https://github.com/zyziyun/reelfold)
 
 ---
 
